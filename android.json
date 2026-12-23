@@ -1,0 +1,9 @@
+{
+  "packageName": "com.cangxu.reader.publicedition",
+  "versionCode": 109,
+  "versionName": "1.2.0",
+  "notes": "从「伴读 → 小说写作」可以保存人物设定、拟大纲、续写和修改末段。候选稿点采纳后才会写入，普通正文改稿会去掉模型自行添加的粗体标记。低内存设备首次生成可能较慢或超时，原稿会保留。切换正文朗读与音色试听时会先停止上一路播放。本版也改善了书内追问、EPUB 导入和续读进度，并支持离线查看隐私政策与使用条款。",
+  "sizeBytes": 281409010,
+  "sha256": "e3f2da7ff0fec3776a4b87b3a2fb754d3efc55ed3812ad39e536921b614dd67e",
+  "apkUrl": "https://github.com/liuhaitinglong-coder/qianyi-reader-downloads/releases/download/android-public-v1.2.0-build109/qianyi-reader-public-1.2.0-109.apk"
+}
